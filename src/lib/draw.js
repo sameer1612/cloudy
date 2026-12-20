@@ -14,9 +14,9 @@ const cssVar = (n) => getComputedStyle(document.documentElement).getPropertyValu
 export function draw(canvas, placed, { font, palette }) {
   const ctx = canvas.getContext('2d');
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-  ctx.fillStyle = cssVar('--surface') || '#fff';
+  ctx.fillStyle = cssVar('--card') || '#fff';
   ctx.fillRect(0, 0, W, H);
-  const colors = PALETTES[palette] || [cssVar('--text'), cssVar('--accent'), cssVar('--muted')];
+  const colors = PALETTES[palette] || [cssVar('--foreground'), cssVar('--primary'), cssVar('--muted-foreground')];
   for (const p of placed) {
     ctx.save();
     ctx.font = `700 ${p.size}px "${font}"`;

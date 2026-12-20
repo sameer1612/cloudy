@@ -1,6 +1,6 @@
 # Cloudy
 
-A word cloud generator built with React and Vite. Paste text, tune the look, copy the image.
+A word cloud generator built with React, Vite and shadcn/ui. Source: https://github.com/sameer1612/cloudy Paste text, tune the look, copy the image.
 
 ## Run
 

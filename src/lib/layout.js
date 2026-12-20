@@ -1,5 +1,5 @@
 export const W = 1200;
-export const H = 720;
+export const H = 1000;
 
 // Spiral: radius grows SPIRAL px per radian, stretched ASPECT times wider than tall.
 const SPIRAL = 2.2;

@@ -37,7 +37,7 @@ const Cloud = forwardRef(function Cloud({ words, font, orient, shape, seed, pale
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     mq.addEventListener('change', bump);
     const mo = new MutationObserver(bump);
-    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     return () => {
       mq.removeEventListener('change', bump);
       mo.disconnect();
